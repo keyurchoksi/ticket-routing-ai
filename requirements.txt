@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+fastapi
+uvicorn
+joblib
+matplotlib
+seaborn
+jupyter
